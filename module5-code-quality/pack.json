@@ -1,0 +1,6 @@
+[
+  {"text": "To install the model, copy the HydraAI folder from the USB drive to your computer and run start.bat. The model file loads automatically on first launch."},
+  {"text": "HydraAI runs a local llama.cpp model, so it works fully offline with no internet connection and no data ever leaving your machine."},
+  {"text": "To reset your chat history, close HydraAI and delete the history.json file in the app folder. A fresh log is created the next time you start it."},
+  {"text": "The knowledge pack is the set of text chunks the assistant searches to answer questions. You can swap packs to change what HydraAI knows about."}
+]
